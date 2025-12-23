@@ -1,0 +1,5 @@
+<h1>Edit product</h1>
+
+<%= image_tag @product.featured_image if @product.featured_image.attached? %>
+<%= render "form", product: @product %>
+<%= link_to "Cancel", @product %>
